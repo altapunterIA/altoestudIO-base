@@ -1,0 +1,40 @@
+{
+  "tipo": "reel",
+  "cabecera": true,
+  "escenas": [
+    {
+      "tipo": "apertura",
+      "duracion": 2.5,
+      "clip": "plano-a",
+      "texto": "Inscripciones abiertas",
+      "destacado": "Matemática",
+      "detalle": "Etiqueta de ejemplo"
+    },
+    {
+      "tipo": "fotos",
+      "duracion": 2.5,
+      "fotos": [
+        "foto-a",
+        "foto-b"
+      ],
+      "texto": "Talleres para\ntoda la familia",
+      "destacado": "Comunidad"
+    },
+    {
+      "tipo": "frase",
+      "duracion": 2.5,
+      "clip": "plano-b",
+      "texto": "Lunes a viernes por la tarde",
+      "destacado": "Emprendimientos"
+    },
+    {
+      "tipo": "cierre",
+      "duracion": 3,
+      "planos": [
+        "plano-a"
+      ],
+      "cta": "Escribinos y reservá tu lugar",
+      "destacado": "Acompañamiento"
+    }
+  ]
+}

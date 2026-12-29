@@ -1,0 +1,14 @@
+{
+  "tipo": "reel",
+  "cabecera": true,
+  "voz": "relato",
+  "subtitulos": "relato.srt",
+  "medios": {
+    "voces": { "relato": "{cliente}/material/relato.m4a" }
+  },
+  "escenas": [
+    { "tipo": "apertura", "clip": "plano-a", "duracion": 5, "texto": "Una tarde\nsin apuro" },
+    { "tipo": "clips", "planos": ["plano-b", "plano-a"], "duracion": 5.5, "texto": "Con tiempo" },
+    { "tipo": "cierre", "planos": ["plano-b"], "duracion": 4.5 }
+  ]
+}

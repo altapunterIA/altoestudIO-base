@@ -1,0 +1,40 @@
+{
+  "tipo": "reel",
+  "cabecera": true,
+  "escenas": [
+    {
+      "tipo": "apertura",
+      "duracion": 2.5,
+      "clip": "plano-a",
+      "texto": "Vení",
+      "destacado": "Hoy",
+      "detalle": "Etiqueta de ejemplo"
+    },
+    {
+      "tipo": "fotos",
+      "duracion": 2.5,
+      "fotos": [
+        "foto-a",
+        "foto-b"
+      ],
+      "texto": "Talleres",
+      "destacado": "Abril"
+    },
+    {
+      "tipo": "frase",
+      "duracion": 2.5,
+      "clip": "plano-b",
+      "texto": "Es gratis",
+      "destacado": "Sumate"
+    },
+    {
+      "tipo": "cierre",
+      "duracion": 3,
+      "planos": [
+        "plano-a"
+      ],
+      "cta": "Escribinos",
+      "destacado": "Hoy"
+    }
+  ]
+}

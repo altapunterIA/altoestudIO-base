@@ -1,0 +1,14 @@
+{
+  "clips": {
+    "plano-a": {
+      "fuente": "{cliente}/material/plano-a.mp4"
+    },
+    "plano-b": {
+      "fuente": "{cliente}/material/plano-b.mp4"
+    }
+  },
+  "fotos": {
+    "foto-a": "{cliente}/material/foto-a.jpg",
+    "foto-b": "{cliente}/material/foto-b.jpg"
+  }
+}

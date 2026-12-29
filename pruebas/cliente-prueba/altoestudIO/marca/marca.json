@@ -1,0 +1,60 @@
+{
+  "colores": {
+    "fondo": "#10201f",
+    "superficie": "#1a3331",
+    "texto": "#f6f1e7",
+    "acento": "#c8553d",
+    "acentoClaro": "#f2a65a",
+    "suave": "#c3cdc8",
+    "filete": "rgba(246,241,231,0.3)"
+  },
+  "fuentes": {
+    "titulo": {
+      "familia": "Oswald",
+      "peso": 600,
+      "mayusculas": true
+    },
+    "destacado": {
+      "familia": "Unbounded",
+      "peso": 700
+    },
+    "texto": {
+      "familia": "Inter",
+      "peso": 400
+    },
+    "etiqueta": {
+      "familia": "Inter",
+      "peso": 600,
+      "mayusculas": true,
+      "espaciado": "0.14em"
+    }
+  },
+  "fuentesLocales": [
+    {
+      "familia": "Oswald",
+      "archivo": "marca/fuentes/oswald-latin-600-normal.woff2",
+      "peso": 600
+    },
+    {
+      "familia": "Unbounded",
+      "archivo": "marca/fuentes/unbounded-latin-700-normal.woff2",
+      "peso": 700
+    },
+    {
+      "familia": "Inter",
+      "archivo": "marca/fuentes/inter-latin-400-normal.woff2",
+      "peso": 400
+    },
+    {
+      "familia": "Inter",
+      "archivo": "marca/fuentes/inter-latin-600-normal.woff2",
+      "peso": 600
+    },
+    {
+      "familia": "Inter",
+      "archivo": "marca/fuentes/inter-latin-700-normal.woff2",
+      "peso": 700
+    }
+  ],
+  "logo": "marca/logo.svg"
+}

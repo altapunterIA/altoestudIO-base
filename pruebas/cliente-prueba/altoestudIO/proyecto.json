@@ -1,0 +1,21 @@
+{
+  "nombre": "Marca de Prueba",
+  "nombreCorto": "Marca de Prueba",
+  "carpetas": {
+    "sitio": "",
+    "material": ""
+  },
+  "estilos": [],
+  "fuentesHtml": [],
+  "logo": "",
+  "contacto": {
+    "cta": "Escribinos",
+    "destacado": "Hoy",
+    "detalle": "Datos de ejemplo",
+    "lineas": [
+      "Calle Falsa 123",
+      "ejemplo.com"
+    ]
+  },
+  "grade": ""
+}

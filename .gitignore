@@ -1,0 +1,8 @@
+node_modules/
+.remotion/
+# Accesos a <carpeta del cliente>/altoestudIO: los datos de cada cliente viven en su carpeta
+# y no van a este repositorio. Se recrean con  npm run enlazar  según clientes.json.
+proyectos/
+# Qué clientes tiene cada uno y dónde: es de cada computadora y no se comparte.
+clientes.json
+*.log

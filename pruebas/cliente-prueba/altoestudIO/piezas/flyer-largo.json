@@ -1,0 +1,20 @@
+{
+  "tipo": "flyer",
+  "formatos": [
+    "post",
+    "historia"
+  ],
+  "foto": "foto-a",
+  "etiqueta": "Etiqueta de ejemplo",
+  "titulo": "Jornada de puertas abiertas",
+  "destacado": "Emprendimientos",
+  "fecha": "1 de enero",
+  "hora": "10 h",
+  "detalle": "Datos de ejemplo",
+  "items": [
+    "Primera\nactividad",
+    "Segunda\nactividad",
+    "Tercera\nactividad"
+  ],
+  "firma": "ejemplo.com"
+}
